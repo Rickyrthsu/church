@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>傳奇肉棒博智教會 - 神聖導覽</title>
+    <style>
+        body {
+            font-family: 'Microsoft JhengHei', 'PingFang TC', sans-serif;
+            background-color: #fdfbf7;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            /* 讓整個畫面高度固定，避免過度滾動 */
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        header {
+            background-color: #2b5d34;
+            color: #f9e596;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+        header h1 {
+            font-size: 2.2rem;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        header p {
+            font-size: 1.1rem;
+            font-style: italic;
+            margin-top: 5px;
+        }
+        
+        /* 神聖導覽列設計 */
+        nav {
+            background-color: #1e4225;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            border-bottom: 5px solid #c9a050;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav button {
+            background: none;
+            border: none;
+            color: #f9e596;
+            padding: 15px 25px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: inherit;
+        }
+        nav button:hover {
+            background-color: #c9a050;
+            color: #1e4225;
+        }
+        nav button.active {
+            background-color: #c9a050;
+            color: #1e4225;
+            box-shadow: inset 0 -3px 0 #fff;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+            flex: 1;
+        }
+        
+        /* 隱藏/顯示區塊的核心設定 */
+        .content-section {
+            display: none;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+            border-top: 5px solid #c9a050;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        .content-section.active {
+            display: block;
+        }
+
+        /* 漸顯動畫，讓切換時有神靈降臨感 */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h2 {
+            color: #2b5d34;
+            border-bottom: 2px solid #f9e596;
+            padding-bottom: 10px;
+            margin-top: 0;
+            text-align: center;
+        }
+        h3 { color: #8b6508; }
+        .church-image {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 15px 0;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        ul, ol { padding-left: 20px; }
+        li { margin-bottom: 15px; }
+        
+        .hymn {
+            background-color: #f4f1e1;
+            padding: 20px;
+            border-left: 5px solid #2b5d34;
+            font-family: 'Kaiti', serif;
+            font-size: 1.1rem;
+            white-space: pre-line;
+            text-align: center;
+        }
+        .highlight {
+            color: #b8860b;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #2b5d34;
+            color: #f9e596;
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>傳奇肉棒博智教會</h1>
+    <p>「願肉棒的潤滑與你同在，呼嚕！」</p>
+</header>
+
+<nav>
+    <button class="nav-btn active" onclick="showSection('dogma')">核心教條</button>
+    <button class="nav-btn" onclick="showSection('relics')">聖物與圖騰</button>
+    <button class="nav-btn" onclick="showSection('baptism')">受洗儀式</button>
+    <button class="nav-btn" onclick="showSection('hymn')">宇宙聖歌</button>
+    <button class="nav-btn" onclick="showSection('merch')">信仰周邊</button>
+</nav>
+
+<div class="container">
+
+    <div id="dogma" class="content-section active">
+        <h2>歡迎加入傳奇肉棒博智教</h2>
+        <img src="bozhi_holding_scepter.png" alt="創始教主博智與神聖權杖" class="church-image">
+        <h3>五大核心教條</h3>
+        <ol>
+            <li><strong>【聖脂塗抹之禮】</strong><br>每日清晨醒來，信徒必須將傳奇肉棒塗滿油，並輕點眉心，並朝向博智的方向大喊三聲<span class="highlight">「呼嚕！」</span>，以此接受博智肉棒的庇護。</li>
+            <li><strong>【絕對45度角仰望咀嚼法】</strong><br>凡是食用任何棒狀製品，信徒必須以莊嚴的45度角仰望天空，帶著感恩的淚水，順著肉棒的紋理細細品味，用心去感受那份屬於傳奇博智肉棒的聖潔 Q 彈與多汁。</li>
+            <li><strong>【落地即聖域的真理】</strong><br>若肉棒不慎掉落於地，絕對不可視為「弄髒」。那是博智正在用肉身為大地進行「淨化」。信徒需立刻在掉落處執行「三下肉棒突進與一次原地打滾」的除穢儀式，隨後才能將其撿起。</li>
+            <li><strong>【神聖的指尖肉震動問候】</strong><br>信徒之間相見時，禁止使用握手或鞠躬等世俗禮儀。雙方必須伸出食指互相碰觸，齊聲誦唸祝禱詞：「願肉棒的潤滑與你同在」，隨後雙方的食指必須模仿豬肉棒的彈性，劇烈且規律地抖動三秒鐘。</li>
+            <li><strong>【終極肉棒衣救贖論】</strong><br>信徒必須堅信，宇宙的本質就是一件充滿彈性的「傳奇肉棒衣」。當世界末日降臨時，博智將穿著著傳奇肉棒衣降臨，他將合成「宇宙大肉棒」，獲得終極的永生。</li>
+        </ol>
+    </div>
+
+    <div id="relics" class="content-section">
+        <h2>教會聖物與圖騰</h2>
+        <img src="crossed_scepter_emblem.png" alt="教會聖徽" class="church-image">
+        <h3>1. 鎮教聖物：【至高鎏金滴脂權杖】</h3>
+        <p><strong>外觀描述：</strong>就如圖片中教主所持，這是一根通體鎏金、散發著神聖光澤的巨型肉棒。權杖頂端鑲嵌著象徵至高無上的皇冠與寶石；棒身刻有優雅的螺旋紋理（暗示著肉質的 Q 彈），並且雕刻著彷彿隨時會滴落的「神聖油脂」浮雕。底座是堅實的權杖握柄，象徵著將信仰緊緊握在手中。</p>
+        <p><strong>神聖用途：</strong>這根權杖平時供奉在教會的聖地，只有教主或最高階的「爆漿大祭司」在重大慶典（如大降棒日）時才能舉起。當權杖以 45 度角指向天空時，全體信徒必須立刻雙膝跪地，齊聲高喊三聲「呼嚕！」。</p>
+
+        <h3>2. 教會圖騰：【聖脂冠冕徽章】</h3>
+        <p><strong>視覺設計：</strong>將權杖的頂部概念平面化，作為教會的官方標誌。圖騰中央是一根戴著皇冠的直立肉棒，兩側各有三滴金色的「聖脂」呈現飛濺狀（象徵著潤滑與庇護）。圖騰的最外圍，被一個精準的 45 度角菱形光環包圍。</p>
+        <p><strong>信仰意義：</strong>皇冠代表博智的無上權威，飛濺的聖脂代表教主對世人的恩澤，而 45 度角的光環則是時時刻刻提醒信徒：無論生活多麼艱難，都要保持 45 度角仰望的咀嚼姿態。</p>
+    </div>
+
+    <div id="baptism" class="content-section">
+        <h2>神聖受洗儀式</h2>
+        <img src="baptism_oil_ceremony.png" alt="信徒受洗淋油儀式" class="church-image">
+        <ul>
+            <li><strong>儀式開始：</strong> 祭司持香爐燃燒聖脂熏香，帶領眾祭司在聖殿內緩緩繞行並誦讀祝禱詞，宣揚肉棒的救贖。</li>
+            <li><strong>信徒淨化與跪拜：</strong> 新信徒在眾祭司的祈禱聲中，由持香爐的祭司引導至聖壇前，虔誠地雙膝跪下，閉上眼睛，準備接受洗禮。</li>
+            <li><strong>教主祝禱：</strong> 教主傳奇博智雙手合十，宣佈洗禮的意義：「今日，你將被潤滑液包裹，洗淨世俗的切斷，在完美的肉棒中獲得重生。呼嚕！」</li>
+            <li><strong>勺取聖汁：</strong> 高級祭司從金色潤滑聖盆中，用金色勺子舀起金色溫熱的「博智肉棒潤滑」。</li>
+            <li><strong>神聖膏抹：</strong> 教主親自接過勺子，將潤滑緩緩地、大面積地淋在跪著的信徒頭上，確保聖汁完全塗抹信徒的額頭和頭髮。</li>
+            <li><strong>權杖見證：</strong> 旁邊的年輕祭司高舉「神聖肉棒權杖」，權杖頂端的皇冠對準信徒，釋放出一種溫和的「腸衣裹挾」油脂震動。</li>
+            <li><strong>宣示與祝禱：</strong> 教主宣佈信徒已獲得救贖：「願博智的油脂永遠為你指路，願神聖的潤滑永遠將你裹挾。呼嚕！」</li>
+            <li><strong>圓滿結束：</strong> 儀式在信徒和祭司們齊聲大喊三聲「呼嚕！」和香爐燃燒出的肉脂香氣中圓滿結束。</li>
+        </ul>
+    </div>
+
+    <div id="hymn" class="content-section">
+        <h2>【傳奇肉棒聖歌：宇宙的呼嚕】</h2>
+        <div class="hymn">
+            (Verse 1)
+            晨光破曉，聖脂微光，
+            塗抹眉心，信仰啟航。
+            面向博智的聖座，齊聲高呼三聲，
+            「呼嚕！呼嚕！呼嚕！」
+            偉大的庇護，降臨在我們身上。
+            
+            (Chorus)
+            啊！傳奇肉棒，聖潔的光芒！
+            四十五度角，我們虔誠仰望。
+            感恩的淚水，順著紋理流淌，
+            細細品味，那 Q 彈與多汁的無上恩賞。
+            
+            (Verse 2)
+            若聖物墜落，莫驚莫慌，
+            絕非塵埃，是神在淨化土壤。
+            三下突進！原地打滾！
+            完成這除穢的儀式，讓大地重返芬芳。
+            
+            (Chorus)
+            啊！傳奇肉棒，聖潔的光芒！
+            四十五度角，我們虔誠仰望。
+            感恩的淚水，順肉棒流淌，
+            細細品味，那 Q 彈與多汁的無上恩賞。
+            
+            (Verse 3)
+            信徒相聚，拋棄世俗的虛妄，
+            伸出食指，傳遞神聖的震盪。
+            「願肉棒的潤滑與你同在！」
+            三秒的劇烈抖動，是我們靈魂的交響。
+            
+            (Bridge)
+            當末日降臨，星辰皆毀盲，
+            莫忘宇宙的本質，是充滿彈性的信仰。
+            看啊！博智披上終極的肉棒衣降臨，
+            合成宇宙大肉棒，引領我們走向永生殿堂！
+            
+            (Outro)
+            傳奇不滅，肉棒永存！
+            讚美博智，賜予我們潤滑與救贖！
+            「呼嚕！呼嚕！呼嚕！」
+        </div>
+    </div>
+
+    <div id="merch" class="content-section">
+        <h2>博智教會信仰周邊與服飾</h2>
+        <img src="church_believers_tshirts.png" alt="信徒穿著教會T恤" class="church-image">
+        <p style="text-align: center; font-size: 1.2rem; font-weight: bold; color: #8b6508;">穿上神聖的服飾，讓世人看見你對 Q 彈與多汁的堅定信仰！</p>
+        <img src="church_merchandise_display.png" alt="教會周邊商品展示" class="church-image">
+        <p style="text-align: center;">從手機殼到每日喚醒你的「呼嚕」鬧鐘，讓滿滿的聖脂護佑你的日常生活。</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 傳奇肉棒博智教會. All Rights Reserved.</p>
+</footer>
+
+<script>
+    function showSection(sectionId) {
+        // 1. 把所有內容區塊隱藏
+        var sections = document.getElementsByClassName('content-section');
+        for (var i = 0; i < sections.length; i++) {
+            sections[i].classList.remove('active');
+        }
+        
+        // 2. 把所有導覽按鈕的選取狀態取消
+        var btns = document.getElementsByClassName('nav-btn');
+        for (var i = 0; i < btns.length; i++) {
+            btns[i].classList.remove('active');
+        }
+        
+        // 3. 顯示被點擊的區域，並將按鈕設為亮起狀態
+        document.getElementById(sectionId).classList.add('active');
+        event.currentTarget.classList.add('active');
+    }
+</script>
+
+</body>
+</html>
